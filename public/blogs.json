@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "1",
+    "title": "The Future of AI: What to Expect in 2030",
+    "cover_image": "https://i.ibb.co.com/v635vrZW/cover-1-jpg.jpg",
+    "author": "Emma Carter",
+    "author_img": "https://i.ibb.co.com/KjNWdJhq/boy1.png",
+    "posted_date": "2025-08-01",
+    "reading_time": 5,
+    "hashtag": "#technology"
+  },
+  {
+    "id": "2",
+    "title": "5 Daily Habits for a Healthier You",
+    "cover_image": "https://i.ibb.co.com/rGhrhGsY/cover-2-jpg.jpg",
+    "author": "Liam Johnson",
+    "author_img": "https://i.ibb.co.com/s96vHXsY/boy2.jpg",
+    "posted_date": "2025-08-03",
+    "reading_time": 3,
+    "hashtag": "#health"
+  },
+  {
+    "id": "3",
+    "title": "Top 10 Hidden Travel Destinations in 2025",
+    "cover_image": "https://i.ibb.co.com/kVFs3v6X/cover-3-jpg.jpg",
+    "author": "Olivia Bennett",
+    "author_img": "https://i.ibb.co.com/s96vHXsY/boy2.jpg",
+    "posted_date": "2025-07-28",
+    "reading_time": 7,
+    "hashtag": "#travel"
+  },
+  {
+    "id": "4",
+    "title": "How to Budget Like a Pro",
+    "cover_image": "https://i.ibb.co.com/fzjbVmP5/cover-4-jpg.jpg",
+    "author": "Noah Williams",
+    "author_img": "https://i.ibb.co.com/wrSSCH2B/girl2.jpg",
+    "posted_date": "2025-08-05",
+    "reading_time": 6,
+    "hashtag": "#finance"
+  },
+  {
+    "id": "5",
+    "title": "Creating a Balanced Lifestyle in a Busy World",
+    "cover_image": "https://i.ibb.co.com/S7sLyDf7/cover-5-jpg.jpg",
+    "author": "Ava Thompson",
+    "author_img": "https://i.ibb.co.com/Zpb4fyNx/profile.png",
+    "posted_date": "2025-08-08",
+    "reading_time": 4,
+    "hashtag": "#lifestyle"
+  },
+  {
+    "id": "6",
+    "title": "Revolutionizing Learning Through Technology",
+    "cover_image": "https://i.ibb.co.com/7J8H6zyc/cover-6-jpg.jpg",
+    "author": "William Garcia",
+    "author_img": "https://i.ibb.co.com/wrSSCH2B/girl2.jpg",
+    "posted_date": "2025-07-30",
+    "reading_time": 8,
+    "hashtag": "#education"
+  },
+  {
+    "id": "7",
+    "title": "Design Trends That Will Shape the Future",
+    "cover_image": "https://i.ibb.co.com/7J7rHTPX/cover-7-jpg.jpg",
+    "author": "Sophia Martinez",
+    "author_img": "https://i.ibb.co.com/s96vHXsY/boy2.jpg",
+    "posted_date": "2025-08-02",
+    "reading_time": 5,
+    "hashtag": "#design"
+  },
+  {
+    "id": "8",
+    "title": "Boost Your Productivity with These Simple Tools",
+    "cover_image": "https://i.ibb.co.com/7dnvk8SX/cover-8-jpg.jpg",
+    "author": "James Anderson",
+    "author_img": "https://i.ibb.co.com/s96vHXsY/boy2.jpg",
+    "posted_date": "2025-08-10",
+    "reading_time": 3,
+    "hashtag": "#productivity"
+  },
+  {
+    "id": "9",
+    "title": "Exploring the Wonders of Modern Science",
+    "cover_image": "https://i.ibb.co.com/TMNkBnsg/2.png",
+    "author": "Isabella Lee",
+    "author_img": "https://i.ibb.co.com/KjNWdJhq/boy1.png",
+    "posted_date": "2025-07-25",
+    "reading_time": 9,
+    "hashtag": "#science"
+  },
+  {
+    "id": "10",
+    "title": "Culture in the Digital Age: What's Changing?",
+    "cover_image": "https://i.ibb.co.com/gMJ3DN12/3.png",
+    "author": "Benjamin Clark",
+    "author_img": "https://i.ibb.co.com/Zpb4fyNx/profile.png",
+    "posted_date": "2025-08-12",
+    "reading_time": 6,
+    "hashtag": "#culture"
+  }
+]
